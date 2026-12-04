@@ -1,0 +1,27 @@
+services:
+  api:
+    build: .
+    ports: ["8000:8000"]
+    environment:
+      - DEMANDCAST_DATA=data/raw/demand_history.csv
+      - DEMANDCAST_ARTIFACTS=artifacts
+      - DEMANDCAST_SIGNALS=data/raw/market_signals.jsonl
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/health', timeout=3)"]
+      interval: 10s
+      timeout: 5s
+      retries: 6
+      start_period: 20s
+    restart: unless-stopped
+
+  dashboard:
+    build: .
+    command: streamlit run frontend/dashboard.py --server.address 0.0.0.0 --server.port 8501
+    ports: ["8501:8501"]
+    environment:
+      - API_URL=http://api:8000
+      - PUBLIC_API_URL=http://localhost:8000
+    depends_on:
+      api:
+        condition: service_healthy
+    restart: unless-stopped

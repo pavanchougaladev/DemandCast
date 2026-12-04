@@ -1,0 +1,17 @@
+torch>=2.2
+numpy
+pandas
+scikit-learn
+xgboost
+shap
+statsmodels
+fastapi
+uvicorn
+httpx
+optuna
+matplotlib
+streamlit
+pytest
+# optional text backends for sentiment.py
+# transformers
+# anthropic

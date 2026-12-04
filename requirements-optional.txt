@@ -1,0 +1,11 @@
+# Install the base requirements first.
+# TFT-MTL, graph attention model and neural evaluation:
+torch>=2.2
+# Optional LLM provider (OpenAI-compatible providers only need `requests`):
+google-generativeai>=0.7
+# Optional graph community detection (NumPy fallback exists):
+networkx>=3.2
+# Optional XLSX ingestion for the UCI Online Retail workbook:
+openpyxl>=3.1
+# Optional TreeSHAP explanations (permutation importance is the fallback):
+shap>=0.44

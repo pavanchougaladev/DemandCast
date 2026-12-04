@@ -1,0 +1,67 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Packaging / build output
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Test, type-check and lint caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.pytype/
+.hypothesis/
+.coverage
+.coverage.*
+htmlcov/
+coverage.xml
+.tox/
+.nox/
+
+# --- Secrets / local configuration ---
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# --- Datasets and generated inputs ---
+# Keep the committed .gitkeep placeholders; all loaded/generated data stays local.
+data/raw/*
+!data/raw/.gitkeep
+data/external/
+data/processed/
+data/interim/
+
+# --- Model artifacts and generated outputs ---
+artifacts/*
+!artifacts/.gitkeep
+*.pt
+*.pth
+*.ckpt
+*.joblib
+*.pkl
+*.onnx
+*.h5
+logs/
+*.log
+
+# --- Notebooks, editors and OS files ---
+.ipynb_checkpoints/
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+Desktop.ini
