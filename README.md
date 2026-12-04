@@ -12,6 +12,15 @@ and fuses unstructured news/social signals into bounded advisory adjustments.
 > before operational use. The included TFT-MTL and GAT are TFT/GAT-*inspired*
 > implementations, not reproductions of a specific paper's canonical code.
 
+## Watch the demo
+[![DemandCast AI demo](docs/assets/demandcast-demo-poster.png)](docs/assets/demandcast-demo.mp4)
+
+A two-minute narrated walkthrough of the running dashboard: portfolio overview,
+forecast workspace, anomaly detection, market intelligence, product graph,
+resilience simulator and model health. The demo uses the bundled synthetic
+dataset and the deterministic local text analyzer (no LLM key), so the numbers
+are illustrative.
+
 ## What is implemented
 | Capability | Implementation |
 |---|---|
